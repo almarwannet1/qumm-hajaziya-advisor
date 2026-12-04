@@ -1,0 +1,57 @@
+{
+  "api_provider": "openai",
+  "api_key": "YOUR_API_KEY_HERE",
+  "model": "gpt-4o",
+  "base_url": "https://api.openai.com/v1/chat/completions",
+  "company_name": "قمم حجازية",
+  "advisors": [
+    {
+      "id": "saad",
+      "name": "سعد",
+      "icon": "💼",
+      "role": "استراتيجية أعمال وتسويق"
+    },
+    {
+      "id": "sara",
+      "name": "سارة",
+      "icon": "💰",
+      "role": "مالية ومحاسبة وضرائب"
+    },
+    {
+      "id": "badran",
+      "name": "بدران",
+      "icon": "🎯",
+      "role": "استراتيجية ومخاطر وأزمات"
+    },
+    {
+      "id": "shuaa",
+      "name": "شُعَاع",
+      "icon": "⚖️",
+      "role": "قانوني شامل"
+    },
+    {
+      "id": "safwan",
+      "name": "صفوان",
+      "icon": "⚙️",
+      "role": "تشغيل وتنفيذ"
+    },
+    {
+      "id": "samaher",
+      "name": "سماهر",
+      "icon": "👥",
+      "role": "موارد بشرية متكاملة"
+    },
+    {
+      "id": "abdullah",
+      "name": "عبدالله",
+      "icon": "📋",
+      "role": "سكرتير ومتنسيق"
+    },
+    {
+      "id": "noor",
+      "name": "نور",
+      "icon": "👩‍🏫",
+      "role": "تعليمية وتدريبية"
+    }
+  ]
+}
